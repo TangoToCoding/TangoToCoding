@@ -1,5 +1,16 @@
 # TangoToCoding
 
+## Open source as an architecture principle
+
+I design connected AI work environments using established tools, purposeful integration and independently verifiable outcomes. I select open-source components based on technical fit, maintainability and their **actual licenses**, and adapt them to project requirements where this adds measurable value.
+
+The permissive MIT License originated historically at the Massachusetts Institute of Technology; it is **not** an MIT affiliation or endorsement. License obligations and provenance are checked component by component.
+
+**Current focus:** AI solutions architecture · technical project coordination · systems integration · independent quality assurance. [Portfolio](https://tangotocoding.github.io/) · [Architecture articles](https://tangotocoding.hashnode.dev/).
+
+---
+
+
 **AI Solutions Architecture Â· Systems Integration Â· Technical Project Coordination Â· Quality Assurance**
 
 **Deutsch** â€” Ich konzipiere und koordiniere KI-gestÃ¼tzte technische GesamtlÃ¶sungen. Dabei verbinde ich spezialisierte KI-Agenten, Schnittstellen, Automatisierungswerkzeuge und Entwicklungsumgebungen zu nachvollziehbaren Workflows. Meine Praxisprojekte belegen Anforderungsanalyse, LÃ¶sungsarchitektur, technische Integration, kontrollierte Freigaben und unabhÃ¤ngige QualitÃ¤tsprÃ¼fung. Ich unterscheide meine eigene Konzeption und Projektkoordination klar von KI-gestÃ¼tzter Implementierung. **Berufliches Ziel: AI Solutions Architect.** Offen fÃ¼r passende Festanstellungen und projektbezogene AuftrÃ¤ge.
