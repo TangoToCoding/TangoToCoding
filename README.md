@@ -1,10 +1,12 @@
 # TangoToCoding
 
-**Vom Tango Argentino zur Technologie · From Argentine Tango to Technology**
+**AI Solutions Architecture Â· Systems Integration Â· Technical Project Coordination Â· Quality Assurance**
 
-**Deutsch** · Ich bin professioneller Tango-Argentino-Tänzer und Tanzlehrer und habe TangoKunstWerk gegründet. Kommunikation, Improvisation und Zusammenarbeit prägen meine Arbeit – auf der Tanzfläche und heute auch in der Technik. Aus Neugier entstand mein autodidaktischer Weg in die KI-gestützte Softwareentwicklung und Systemgestaltung. Ich definiere Anforderungen, entwickle Lösungswege, koordiniere KI-Werkzeuge und prüfe die Ergebnisse. Dabei unterscheide ich meine konzeptionelle Arbeit von der KI-gestützten technischen Umsetzung. **Mein berufliches Ziel: AI Solutions Architect.** Meine Stärke ist die Verbindung von Lösungsarchitektur, KI-Systemintegration, technischer Projektkoordination und unabhängiger Qualitätssicherung. Die Referenzen zeigen eigenständige Praxisprojekte; eine bisher ausgeübte Senior-Architektenrolle behaupte ich nicht.
+**Deutsch** â€” Ich konzipiere und koordiniere KI-gestÃ¼tzte technische GesamtlÃ¶sungen. Dabei verbinde ich spezialisierte KI-Agenten, Schnittstellen, Automatisierungswerkzeuge und Entwicklungsumgebungen zu nachvollziehbaren Workflows. Meine Praxisprojekte belegen Anforderungsanalyse, LÃ¶sungsarchitektur, technische Integration, kontrollierte Freigaben und unabhÃ¤ngige QualitÃ¤tsprÃ¼fung. Ich unterscheide meine eigene Konzeption und Projektkoordination klar von KI-gestÃ¼tzter Implementierung. **Berufliches Ziel: AI Solutions Architect.** Offen fÃ¼r passende Festanstellungen und projektbezogene AuftrÃ¤ge.
 
-**English** · I am a professional Argentine tango dancer and teacher and the founder of TangoKunstWerk. Communication, improvisation and collaboration shape my work – on the dance floor and now in technology. Curiosity led me to self-directed learning in AI-assisted software development and systems design. I define requirements, develop solutions, coordinate AI tools and verify results, distinguishing my conceptual work from AI-assisted implementation. **My career goal: AI Solutions Architect.** My focus is solution design, AI systems integration, technical project coordination and independent verification. The evidence comes from self-directed practical projects, not a previously held senior architect position.
+**English** â€” I design and coordinate AI-assisted technical solutions by integrating AI agents, APIs, automation and development environments into reliable, verifiable workflows. My documented independent projects demonstrate requirements analysis, solution architecture, systems integration, technical coordination and evidence-based QA. I distinguish my architecture and coordination responsibilities from AI-assisted implementation. **Career goal: AI Solutions Architect.** Open to suitable permanent roles and project-based assignments.
+
+**Portfolio & bilingual case studies:** https://tangotocoding.github.io/
 
 ### Professional network
 
@@ -13,7 +15,7 @@
 | **[Portfolio-Homepage](https://tangotocoding.github.io/)** | Architecture overview, selected references and project context |
 | **[Drei Architektur-Fallstudien / Three case studies](https://tangotocoding.github.io/#case-studies)** | Bilingual technical evidence and six public PDFs |
 | **[Google Developer Profile](https://g.dev/tangotocoding)** | Public developer identity within the Google Developer Program |
-| **[LinkedIn – TangoToCoding career journey](https://www.linkedin.com/in/tango-dancer-882375410/)** | Professional identity, Argentine tango background and the move into AI-assisted engineering |
+| **[LinkedIn – TangoToCoding career journey](https://www.linkedin.com/in/andreas-ernst-882375410/)** | AI systems architecture, technical project coordination and career opportunities |
 | **[DEV Community – TangoToCoding](https://dev.to/tangotocoding)** | Public developer profile and technical writing |
 
 ### Architecture case studies · Architektur-Fallstudien
@@ -39,7 +41,7 @@ The Python analysis and PsychoPy projects are private; project descriptions here
 
 ---
 
-**One professional identity, five connected destinations:** [Portfolio](https://tangotocoding.github.io/) · [GitHub](https://github.com/TangoToCoding) · [Google Developer](https://g.dev/tangotocoding) · [LinkedIn](https://www.linkedin.com/in/tango-dancer-882375410/) · [DEV Community](https://dev.to/tangotocoding)
+**One professional identity, five connected destinations:** [Portfolio](https://tangotocoding.github.io/) · [GitHub](https://github.com/TangoToCoding) · [Google Developer](https://g.dev/tangotocoding) · [LinkedIn](https://www.linkedin.com/in/andreas-ernst-882375410/) · [DEV Community](https://dev.to/tangotocoding)
 
 *Selected technical work is documented as project-based competence, not as a claim of a previously held senior architecture role. No confidential repositories, credentials or employer contact information are published here.*
 
@@ -60,7 +62,7 @@ The Python analysis and PsychoPy projects are private; project descriptions here
 
 **EN** – I design AI-assisted technical solutions and coordinate their delivery: framing requirements, integrating tools and systems, scoping engineering work and verifying outcomes independently. **Open to suitable permanent roles with a development path toward AI Solutions Architecture, and project-based assignments** in AI systems integration, solution design and technical project coordination. My four [architecture case studies](https://tangotocoding.github.io/#case-studies) and 19 documented references demonstrate project-based work. Leadership is a target responsibility, not a claim of extensive prior external management experience.
 
-[Project collaboration / Projektzusammenarbeit](https://tangotocoding.github.io/#project-collaboration) · [LinkedIn](https://www.linkedin.com/in/tango-dancer-882375410/)
+[Project collaboration / Projektzusammenarbeit](https://tangotocoding.github.io/#project-collaboration) · [LinkedIn](https://www.linkedin.com/in/andreas-ernst-882375410/)
 
 ---
 
